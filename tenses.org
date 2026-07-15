@@ -1,0 +1,298 @@
+#+TITLE: 英文時態文法完整複習
+#+DATE: [2026-07-15 Wed]
+#+OPTIONS: toc:2 num:nil
+#+FILETAGS: :grammar:tense:
+#+TODO: TODO(t) REVIEWING(r) | MASTERED(m)
+#+STARTUP: overview
+
+英文的時態系統常被學成一張「規則表」——先背公式，再背例外。但十二種時態背後其實
+只有兩條軸線在交叉：*時間框架*（現在／過去／未來，這件事發生在哪個時間區塊）跟
+*體貌*（簡單／進行／完成／完成進行，這件事在那個時間區塊裡是「一個事實」、
+「正在發生的過程」、「已經完成的結果」、還是「持續中的過程」）。十二種時態就是
+這兩條軸線交叉出來的十二個格子——搞懂這兩條軸線在問什麼問題，比死背十二套公式
+更容易長期記住。
+
+[[file:grammar-review.org][grammar-review.org]] 已經深入講過「現在完成式 vs 過去
+簡單式」這一對面試裡最常混用的時態，這份文件的任務是把整個十二格的地圖鋪開，確保
+每一個格子都有清楚的心智模型，而不是只顧著最容易出錯的那幾格。
+
+* 十二時態總覽表
+
+先給一張查詢用的總表，之後每一節再展開細節。
+
+#+CAPTION: 十二時態公式總覽（V 表示動詞原形，V-ed 表示過去式，V-pp 表示過去分詞）
+| 時間框架 | 簡單 Simple            | 進行 Continuous          | 完成 Perfect         | 完成進行 Perfect Continuous |
+|----------+-------------------------+---------------------------+------------------------+------------------------------|
+| 現在     | V / V-s                | am/is/are + V-ing        | have/has + V-pp       | have/has been + V-ing       |
+| 過去     | V-ed                    | was/were + V-ing         | had + V-pp             | had been + V-ing            |
+| 未來     | will + V／be going to + V | will be + V-ing          | will have + V-pp       | will have been + V-ing      |
+
+* 現在時間框架：四種現在式各自解決什麼問題 :present:
+
+現在時間框架的四種時態，差別在於這件事跟「說話當下」的關係有多緊密——是完全不
+受此刻影響的恆常事實，還是正在你眼前發生的動作，還是已經在此刻之前累積出來的
+結果。
+
+** TODO 現在簡單式：沒有時間邊界的事實與習慣 :present:simple:
+
+*核心邏輯*：現在簡單式講的不是「現在正在做的動作」，而是一件*沒有時間邊界*
+的事——恆常成立的事實、規律性的習慣、或者一份固定的時刻表／流程。正因為它在講
+「不受此刻限制」的事，才會被誤以為在講「現在」，但其實它跟「此刻」反而是最沒有
+直接關係的一種現在式。
+
+形式：主詞 + 動詞原形（第三人稱單數加 =-s/-es=）；否定與疑問句借助 =do/does=。
+
+訊號詞：=always=、=usually=、=often=、=every day=、=on Mondays=、=twice a year=
+
+例句：
+- =The company reviews applications every quarter.=（固定流程，不受此刻影響）
+- =She works in data analysis.=（描述一個持續成立的身分／習慣，不是此刻正在做的
+  動作）
+
+最容易誤用的地方，是把「正在發生的動作」也套用現在簡單式：
+
+- 錯誤：=I work on the report right now.=（=right now= 這個訊號詞明明指向此刻
+  正在進行的動作，卻用了不帶「進行中」語意的現在簡單式）
+- 正確：=I am working on the report right now.=
+
+一句話收尾：*現在簡單式描述的是不受此刻限制的事實或習慣，一旦句子裡出現「此刻
+正在做」的訊號詞，就代表該換成現在進行式了。*
+
+** TODO 現在進行式：說話當下正在進行的動作，或即將發生的安排 :present:continuous:
+
+*核心邏輯*：現在進行式描述兩件事——第一，說話當下正在進行、尚未結束的動作；
+第二，一個已經確定、通常帶有具體時間的未來安排（因為這個安排「現在」已經在你的
+行事曆上進行中，即使動作本身還沒發生）。
+
+形式：=am/is/are + V-ing=
+
+訊號詞：=now=、=at the moment=、=currently=、=these days=、=this week=
+
+例句：
+- =I'm currently finishing my thesis.=（此刻正在進行的過程）
+- =I'm meeting the hiring manager on Thursday.=（已經確定的未來安排，因為這個
+  安排此刻已經「排定在進行中」）
+
+最容易誤用的地方，是對狀態動詞（stative verbs：=know=、=believe=、=own=、
+=want=、=understand= 這類描述心智狀態或所有關係、而不是動作的動詞）使用進行式——
+這類動詞描述的本來就是一個沒有「進行過程」可言的狀態，硬套進行式等於是說一件
+邏輯上矛盾的事：
+
+- 錯誤：=I am knowing the answer.=
+- 正確：=I know the answer.=
+
+一句話收尾：*進行式的核心是「此刻正在發生的過程」，狀態動詞本身沒有過程可言，
+所以不會有進行式；已經確定的未來安排則是進行式的另一種用法，因為安排此刻已經
+成立。*
+
+** TODO 現在完成式：跟現在還有關係的過去 :present:perfect:
+:PROPERTIES:
+:CUSTOM_ID: present-perfect
+:END:
+
+現在完成式跟過去簡單式的完整對比，[[file:grammar-review.org::*為什麼這兩個時態的選錯，面試官聽得特別清楚？][grammar-review.org 裡已有詳細說明]]，這裡只重述
+核心邏輯與訊號詞，方便查詢。
+
+*核心邏輯*：現在完成式講的是一件事跟「現在」之間那扇窗還沒關——這件事可能是
+從過去延續到現在的狀態、現在為止累積的經驗，或者剛發生、結果現在還看得到的
+動作。判斷依據不是「多久以前」，而是「這件事跟現在的你，有沒有還沒結束的關係」。
+
+形式：=have/has + V-pp=
+
+訊號詞：=already=、=yet=、=since=、=for=、=just=、=ever=、=never=、
+=so far=
+
+例句：
+- =I have already submitted the report.=（剛完成，結果現在還存在）
+- =She has worked here since 2023.=（從過去延續到現在的狀態）
+
+一句話收尾：*只要這件事跟現在之間的窗還沒關，就是現在完成式的地盤；一旦句子
+裡出現明確的過去時間點（=in 2020=、=yesterday=），窗就已經關上，該換成過去
+簡單式。*
+
+** TODO 現在完成進行式：強調過程還在持續 :present:perfect_continuous:
+
+*核心邏輯*：現在完成式跟現在完成進行式的差別，在於你想強調的是「累積出來的
+結果／數量」，還是「這個動作本身到現在為止都還處於進行的過程中」。現在完成
+進行式常常拿來解釋「現在的狀態是怎麼演變出來的」——把鏡頭拉遠，讓聽者看到一段
+持續中的過程，而不只是一個結算完的數字。
+
+形式：=have/has been + V-ing=
+
+訊號詞：=all day=、=for the past few weeks=、=since this morning=、
+=lately=、=recently=
+
+對照例句：
+- =I have written three chapters.=（強調結果：完成的量是三章）
+- =I have been writing all week.=（強調過程：這一整週都在寫，可能還沒寫完，
+  重點是這段持續進行的努力）
+
+一句話收尾：*要報告「做出了多少成果」，用現在完成式數結果；要解釋「這件事是怎麼
+一路走到現在的」，用現在完成進行式講過程，兩者常常可以描述同一件事，差別只在
+鏡頭焦點放在結果還是過程。*
+
+* 過去時間框架：四種過去式各自解決什麼問題 :past:
+
+過去時間框架的四種時態，處理的是「過去這段時間裡，哪些事先發生、哪些事後發生、
+哪些事只是背景」——差別在於怎麼安排過去事件彼此的先後順序與畫面感。
+
+** TODO 過去簡單式：時間上已經封閉的事件 :past:simple:
+
+*核心邏輯*：過去簡單式描述一個時間上已經封閉的事件或狀態——這件事跟現在之間
+隔著一個明確的句點，通常會搭配一個具體的過去時間點。
+
+形式：規則動詞 =V-ed=；不規則動詞需個別記憶（=go → went=、=see → saw=）
+
+訊號詞：=yesterday=、=last year=、=in 2020=、=two years ago=、=when I was a
+student=
+
+例句：
+- =I graduated in 2025.=
+- =We launched the product last spring.=
+
+一句話收尾：*只要這件事有一個明確的過去時間點、而且跟現在之間沒有延續關係，
+就是過去簡單式——這正是它跟現在完成式互斥的判斷依據。*
+
+** TODO 過去進行式：過去某個時間點的背景畫面 :past:continuous:
+
+*核心邏輯*：過去進行式描述過去某個時間點正在進行中、尚未結束的動作，最常見的
+功能是替另一件事搭建「背景畫面」——先用過去進行式鋪陳一個正在發生的場景，再用
+過去簡單式描述打斷這個場景的事件。
+
+形式：=was/were + V-ing=
+
+訊號詞：=while=、=when=、=at that time=、=at 3pm yesterday=
+
+例句：
+- =I was writing my thesis when I received the interview invitation.=（過去
+  進行式鋪陳背景，過去簡單式描述打斷背景的事件）
+- =While the team was reviewing the proposal, new data came in.=
+
+一句話收尾：*過去進行式很少單獨出現，它多半是為了襯托另一個用過去簡單式描述的
+事件——先鋪背景，再讓事件登場。*
+
+** TODO 過去完成式：過去的過去 :past:perfect:
+
+*核心邏輯*：過去完成式描述在過去某個時間點*之前*就已經完成的事，功能是在一句
+話裡釐清兩個過去事件的先後順序——它是「過去的過去」，永遠需要另一個過去時間點
+當作參照座標，單獨拿出來使用沒有意義。
+
+形式：=had + V-pp=
+
+訊號詞：=before=、=after=、=by the time=、=already=（用在過去語境）
+
+例句：
+- =By the time I arrived, the meeting had already started.=（會議開始「這件
+  過去的事」發生在我抵達「這件過去的事」之前）
+- =I had submitted my application before the deadline changed.=
+
+最容易誤用的地方，是以為「只要是更早的過去」就該用過去完成式——但如果句子裡
+根本沒有第二個過去事件需要比較先後，過去簡單式就已經足夠：
+
+- 不必要：=I had graduated in 2025.=（如果這句話沒有在跟另一個過去事件比較
+  先後順序，只是單純陳述畢業這件事，用過去簡單式 =I graduated in 2025= 就好）
+
+一句話收尾：*過去完成式的存在意義，是替一句話裡的兩個過去事件標出先後順序；
+沒有第二個過去事件可以比較，就不需要動用過去完成式。*
+
+** TODO 過去完成進行式：過去某時間點之前持續進行的過程 :past:perfect_continuous:
+
+*核心邏輯*：過去完成進行式描述在過去某個時間點之前，已經持續進行了一段時間的
+動作，強調的是這段過程的持續性——常用來解釋「為什麼後來會演變成那個過去的
+結果」。
+
+形式：=had been + V-ing=
+
+訊號詞：=for=、=since=（用在過去語境）、=by the time=
+
+例句：
+- =I had been working on the dataset for three months before I found the
+  anomaly.=（在「發現異常」這個過去事件之前，已經持續進行了三個月的過程，
+  用來解釋這個發現是怎麼累積出來的）
+
+一句話收尾：*過去完成進行式是過去完成式的「加長版」——不只標出先後順序，還
+把「之前那段過程持續了多久、多用力」也一併交代清楚。*
+
+* 未來時間框架：表達未來的多種方式 :future:
+
+英文表達未來沒有專屬的動詞變化，而是borrow現有的助動詞（will、be going to）
+或現在式的形式來指向未來——這也是為什麼「未來式」的選擇比其他兩個時間框架
+更依賴「這句話背後的意圖」，而不只是單純的文法規則。
+
+** TODO will 未來式與 be going to 未來式：差別在決定是什麼時候做的 :future:simple:
+
+*核心邏輯*：兩者都指向未來，但差別不在「未來的事有多確定」，而在*這個未來的
+決定是什麼時候做的*。=will= 通常用在說話當下才臨時做出的決定、承諾、或
+單純的預測——句子裡沒有「事先安排」的痕跡；=be going to= 則用在說話之前就
+已經有計畫、或者眼前已經有明顯跡象顯示會發生的事。
+
+形式：=will + V（原形）= ／ =am/is/are going to + V=
+
+對照例句：
+- A: =The deadline moved up.= B: =I'll finish it by tonight, then.=
+  （=will=：聽到消息的當下才臨時做出的決定）
+- =I'm going to submit my application next week.=（=going to=：這是早就
+  排定的計畫，不是這一秒才決定的）
+
+最容易誤用的地方，是用 =will= 描述一件明明早有計畫的事，聽起來反而像是臨時
+起意，削弱了你原本想傳達的「這是深思熟慮過的規劃」：
+
+- 顯得像臨時決定：=I will apply for the position next month.=（如果這其實
+  是你醞釀已久的計畫，用 will 反而讓它聽起來像剛剛才想到）
+- 正確：=I am going to apply for the position next month.=
+
+一句話收尾：*這個未來的決定是不是說話當下才拍板的——是，用 will；如果是說話
+之前就已經定案的計畫或看得出跡象的事，用 be going to。*
+
+** TODO 未來進行式：未來某時間點正在進行中的動作 :future:continuous:
+
+*核心邏輯*：未來進行式描述在未來某個時間點正在進行中的動作，常用來禮貌地
+陳述一個已經排定的行程——因為它講的是「到時候我會處於這個過程中」，而不是
+「我決定要做這件事」，所以聽起來比 will 更中性、更不帶「請求對方配合」的
+語氣。
+
+形式：=will be + V-ing=
+
+例句：
+- =This time next week, I will be presenting my research at the
+  conference.=
+- =I'll be traveling during that period, so let's schedule the call for
+  after.=（陳述一個既定行程，語氣比「I won't be available」更委婉）
+
+一句話收尾：*未來進行式把鏡頭對準「到時候正在進行中的畫面」，語氣比直接說
+will 更中性、更適合陳述既定行程而不帶協商意味。*
+
+** TODO 未來完成式：未來某時間點之前會完成的事 :future:perfect:
+
+*核心邏輯*：未來完成式是「未來的過去」——描述在未來某個時間點之前，會已經
+完成的事，功能跟過去完成式相同，只是參照座標換成了未來的某一點。
+
+形式：=will have + V-pp=
+
+例句：
+- =By the time I graduate, I will have published two papers.=（在「畢業」
+  這個未來時間點之前，「發表兩篇論文」這件事會已經完成）
+
+一句話收尾：*未來完成式永遠需要一個未來的時間點當座標，講的是「到那個時候，
+這件事已經是完成式」。*
+
+** TODO 未來完成進行式：到未來某時間點為止已經持續多久 :future:perfect_continuous:
+
+*核心邏輯*：未來完成進行式描述到未來某個時間點為止，已經持續進行了多久——
+強調的是過程的累積時長，常用來凸顯資歷或投入程度。
+
+形式：=will have been + V-ing=
+
+例句：
+- =By next year, I will have been working in this field for five years.=
+
+一句話收尾：*未來完成進行式是未來完成式的加長版，把「到那時候為止已經持續
+多久」的時間長度也一併交代清楚，常見於強調資歷深淺的語境。*
+
+-----
+
+十二個格子裡，面試場合出現頻率最高的其實只有四格：現在簡單式（描述職責與
+習慣）、現在完成式（描述持續累積的經驗）、過去簡單式（描述已結束的具體
+事件）、以及 will／be going to 的未來式（回答「接下來打算怎麼做」）。複習
+順序建議先把這四格練到 MASTERED，其餘八格則是用來讓表達更精準、更有層次的
+加分項。

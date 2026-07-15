@@ -1,0 +1,158 @@
+#+TITLE: 英文面試與職場常用片語複習
+#+DATE: [2026-07-15 Wed]
+#+OPTIONS: toc:2 num:nil
+#+FILETAGS: :vocabulary:interview:
+#+TODO: TODO(t) REVIEWING(r) | MASTERED(m)
+#+STARTUP: overview
+
+單字量再大，面試裡真正讓人聽起來「像業界的人在說話」的，往往是一組一組固定
+搭配在一起的片語（collocation）——這些片語沒辦法從文法規則推導出來，只能
+當成一個不可拆解的整體記下來，用錯其中一個字，整組搭配的自然度就會垮掉
+（例如 =be responsible for= 換成 =be responsible to= 意思就整個偏掉，這在
+[[file:grammar-review.org::*為什麼介系詞沒有規則可以推導，只能一組一組記？][grammar-review.org 的介系詞那一節]] 已經談過同樣的道理）。這份文件把面試與
+職場場合最高頻用到的片語，依照「這句話想達成什麼溝通目的」分成五組，而不是
+按字母順序或詞性排列——因為面試當下你要提取的不是「這個字怎麼用」，而是「我
+現在想表達哪一種意思，該伸手拿哪一組片語」。
+
+* TODO 描述職責與貢獻：如何講清楚你做過什麼、扮演什麼角色 :responsibilities:
+
+面試裡最常被問到、也最容易講得單薄的部分，就是描述自己的職責——只會說
+=I did X= 會顯得平淡，這一組片語能把「你做了什麼」講得更立體，區分出你是
+主要負責人、共同參與者、還是提供支援的角色。
+
+- =be responsible for something= — 對某件事負全責。=I was responsible for
+  the entire onboarding process.=
+- =be in charge of something= — 負責主導、管理某件事，語氣比
+  responsible for 更強調「掌控／領導」的成分。=I was in charge of
+  coordinating between three departments.=
+- =play a key role in something= — 在某件事裡扮演關鍵角色（不一定是唯一
+  負責人，但貢獻舉足輕重）。=I played a key role in redesigning the
+  onboarding flow.=
+- =take the lead on something= — 主動扛起某件事的領導責任，帶有「這是我
+  主動承擔」的語氣。=I took the lead on migrating the legacy system.=
+- =be well-versed in something= — 對某個領域或技能非常熟練、有深厚經驗。
+  =I'm well-versed in statistical modeling and data visualization.=
+- =have a proven track record of doing something= — 有明確過去成績可以
+  佐證的經歷，適合搭配具體數字使用。=I have a proven track record of
+  delivering projects ahead of schedule.=
+
+一句話收尾：這一組片語的差別在於「你在這件事裡的位置」——單獨扛責任用
+=responsible for=，主導管理用 =in charge of=，關鍵貢獻但非唯一負責人用
+=play a key role in=，選對位置，敘述才不會顯得誇大或委屈自己。
+
+* TODO 描述解決問題與流程改善：讓「我解決了問題」聽起來有方法 :problem_solving:
+
+面試官問「舉一個你解決困難的例子」時，光說 =I solved the problem= 沒有畫面
+感。這一組片語能把解決問題的過程講出層次——從發現問題、找出根因，到提出並
+落實解法。
+
+- =troubleshoot an issue= — 排查、診斷問題，強調系統性地找出故障點。
+  =I troubleshot a recurring data pipeline failure.=
+- =get to the bottom of something= — 追查到問題的根本原因，語氣比
+  troubleshoot 更口語、更強調「鍥而不捨查到底」的過程。=It took two weeks
+  to get to the bottom of the discrepancy in the results.=
+- =come up with a solution= — 想出、提出一個解決方案，強調從無到有的
+  發想過程。=I came up with a solution that reduced processing time by
+  half.=
+- =iterate on something= — 針對一個初步版本反覆修改、逐步改進，適合描述
+  非一次到位的改善過程。=We iterated on the model for several rounds before
+  reaching acceptable accuracy.=
+- =streamline a process= — 把一個流程簡化、變得更有效率，通常暗示原本
+  流程繁瑣或有多餘步驟。=I streamlined the reporting process by automating
+  the data collection step.=
+- =bridge the gap between A and B= — 銜接兩個原本脫節的部分（例如兩個
+  團隊、理論與實作），強調你扮演的是溝通與整合的角色。=My role was to
+  bridge the gap between the research team and the engineering team.=
+
+一句話收尾：這一組片語各自對應解決問題的不同階段——查根因用
+=troubleshoot／get to the bottom of=，發想方案用 =come up with=，反覆改善
+用 =iterate on=，把流程變好用 =streamline=，銜接兩端用 =bridge the gap=，
+挑對階段用詞，敘述就會有清楚的因果順序。
+
+* TODO 團隊合作與溝通：把「我們有討論過」講得更精確 :teamwork:
+
+團隊合作類問題最容易講成空泛的「we communicated well」。這一組片語能把
+溝通的具體動作——誰知會了誰、有沒有達成共識、有沒有把意見納入考量——講得
+更精確。
+
+- =touch base with someone= — 跟某人簡短聯繫、同步近況，語氣輕鬆、非正式
+  但完全適合職場語境。=I touched base with the client before finalizing
+  the proposal.=
+- =loop someone in= — 把某人納入溝通圈、讓對方知情，常用在描述資訊同步的
+  動作。=I looped in the design team as soon as the requirements changed.=
+- =be on the same page= — 雙方（或多方）對某件事的理解一致，沒有認知落差。
+  =We made sure everyone was on the same page before the launch.=
+- =reach a consensus= — 經過討論後達成共識，語氣比 be on the same page
+  更正式，通常暗示過程中有不同意見需要調和。=After several meetings, we
+  reached a consensus on the pricing strategy.=
+- =take something into account= — 把某個因素納入考量，用來描述決策過程
+  的周全度。=We took the client's budget constraints into account when
+  designing the solution.=
+- =weigh in on something= — 針對某件事提出自己的看法或意見，通常用在描述
+  被邀請發表意見的情境。=I was asked to weigh in on the technical
+  feasibility of the proposal.=
+
+一句話收尾：這一組片語按溝通的「動作先後」排列——先 =touch base= 或
+=loop in= 讓資訊流通，再透過 =weigh in= 收集意見、=take into account=
+納入考量，最後才談得上 =reach a consensus= 或確認 =be on the same page=，
+描述團隊合作時照這個順序敘述會顯得更有條理。
+
+* TODO 面對不確定或困難問題：誠實又不失專業的表達方式 :hedging:
+
+被問到不熟悉的問題、或需要承認自己不確定時，直接說 =I don't know= 顯得
+準備不足。這一組片語能讓「我不確定」聽起來仍然專業、有方法，而不是心虛。
+
+- =to the best of my knowledge= — 就我所知（帶有「這是我目前掌握的資訊，
+  但不排除有例外」的保留語氣）。=To the best of my knowledge, the current
+  approach hasn't been tested at scale.=
+- =off the top of my head= — 憑印象、沒有事先查證地回答，用在你確實知道
+  但想保留修正空間的時候。=Off the top of my head, I'd estimate around
+  20%, but I'd want to verify that.=
+- =I'd have to double-check that= — 誠實表明需要確認才能給出精確答案，
+  展現嚴謹態度而不是隨口猜測。=I'd have to double-check the exact figures,
+  but the trend was clearly upward.=
+- =that being said= — 承接前一句話，帶出一個補充或轉折的觀點，語氣比
+  =but= 更正式、更適合陳述完整論點後的轉折。=The results were promising.
+  That being said, the sample size was fairly small.=
+- =more often than not= — 描述一個雖非絕對、但大部分情況下成立的傾向，
+  比生硬地說 =usually= 多了一點口語的自然度。=More often than not, the
+  bottleneck was in data preprocessing rather than the model itself.=
+
+一句話收尾：這一組片語的共同功能是替「不完全確定」的內容加上恰當的保留
+語氣——與其含糊地說 =maybe= 或乾脆地說 =I don't know=，用這些片語能把
+「我確定到什麼程度」講得清楚，反而顯得更可信。
+
+* TODO 邏輯轉折與連貫：讓一整段回答聽起來是一條線，不是拼貼的句子 :connectors:
+
+行為式面試題的回答通常需要講一段有前因後果的故事（情境、行動、結果），
+沒有轉折片語銜接的話，句子跟句子之間會顯得像各自獨立的碎片。這一組片語
+是段落之間的黏著劑。
+
+- =having said that= — 承接前一段的內容，帶出一個限定或反向的補充，功能
+  與 =that being said= 相同，適合放在段落開頭。=Having said that, there
+  were still a few edge cases we hadn't anticipated.=
+- =on top of that= — 在前一點之外再補充一個同方向的重點，強調「不只如此」
+  的疊加感。=On top of that, the new process also reduced onboarding time
+  by a week.=
+- =as a result= — 直接點出前面敘述導致的結果，把因果關係講得明確。=We
+  automated the manual checks. As a result, error rates dropped
+  significantly.=
+- =with that in mind= — 表示接下來的行動或決定，是考量了前面提到的因素
+  之後做出的，用來連接「背景資訊」跟「你採取的行動」。=With that in mind,
+  I decided to prioritize the highest-risk components first.=
+- =all things considered= — 綜合權衡各種因素之後的整體結論，適合用在
+  回答的收尾，把整段敘述收攏成一個總結。=All things considered, the
+  project was a valuable learning experience despite the delays.=
+
+一句話收尾：這一組片語對應說故事的不同接點——=on top of that= 疊加同方向
+的重點，=as a result= 點出因果，=with that in mind= 銜接背景與行動，
+=having said that= 帶出轉折，=all things considered= 收尾總結，把它們
+當成句子與句子之間的接榫來用，整段回答才會聽起來是一條連貫的敘事，而不是
+幾個各自獨立的句子。
+
+-----
+
+背這些片語時，與其逐條孤立地記，不如照上面的分組方式，把每一組想像成
+「回答某一類面試問題時，我會依序用到的一串工具」——描述職責時從第一組挑，
+講解決問題的過程時換到第二組，需要承認不確定時換到第四組。分組記憶比逐條
+背誦更容易在面試當下被正確地提取出來。

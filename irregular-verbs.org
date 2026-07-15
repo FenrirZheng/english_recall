@@ -1,0 +1,225 @@
+#+TITLE: 英文不規則動詞變化表
+#+DATE: [2026-07-15 Wed]
+#+OPTIONS: toc:2 num:nil
+#+FILETAGS: :grammar:verbs:
+#+TODO: TODO(t) REVIEWING(r) | MASTERED(m)
+#+STARTUP: overview
+
+不規則動詞常被當成一份沒有規律的清單去死背，但它們其實可以照「過去式跟過去
+分詞之間的關係」分成三大類——這個分類本身就是最省力的記憶法，因為背過一個
+verb 之後，你其實同時記住了同一類裡其他幾十個字的變化模式，而不是每個字
+各自獨立硬背三個形式。這份文件把常用的不規則動詞照這三大類分組，最後加一組
+「形似字」——那些長得很像、意思卻完全不同的動詞（=lie= vs =lay=、=rise= vs
+=raise=），這組是面試口語裡最容易一開口就講錯的地方。
+
+每個字的「過去分詞」是使用現在完成式（[[file:tenses.org::#present-perfect][詳見 tenses.org]]）跟被動語態
+（[[file:grammar-review.org::*為什麼「誰做的」有時候該講，有時候故意不講？][詳見 grammar-review.org]]）時真正會用到的形式——=have done=、=was
+written= 裡的 =done= 跟 =written= 都是過去分詞，不是過去式，這也是為什麼
+這張表要把過去式跟過去分詞分開列，而不是只列一個「過去形」。
+
+* TODO 三態全同：原形、過去式、過去分詞長得一模一樣 :pattern_aaa:
+
+這一類動詞最好背——三個位置永遠填同一個字，唯一要小心的是「這個字現在到底
+是哪個時態」得靠句子裡的其他線索（時間副詞、助動詞）去判斷，因為動詞本身
+的拼法完全不會提示你。
+
+#+CAPTION: 三態全同（A-A-A 型）
+| 原形       | 過去式     | 過去分詞   | 中文意思       |
+|------------+------------+------------+----------------|
+| =cut=      | =cut=      | =cut=      | 切、削減       |
+| =put=      | =put=      | =put=      | 放置           |
+| =set=      | =set=      | =set=      | 設定、安置     |
+| =hit=      | =hit=      | =hit=      | 打、擊中       |
+| =hurt=     | =hurt=     | =hurt=     | 傷害           |
+| =cost=     | =cost=     | =cost=     | 花費           |
+| =let=      | =let=      | =let=      | 讓、允許       |
+| =shut=     | =shut=     | =shut=     | 關上           |
+| =spread=   | =spread=   | =spread=   | 散布、擴散     |
+| =bet=      | =bet=      | =bet=      | 打賭           |
+| =quit=     | =quit=     | =quit=     | 放棄、辭職     |
+| =split=    | =split=    | =split=    | 分裂、分攤     |
+| =broadcast=| =broadcast=| =broadcast=| 廣播、播送     |
+| =read=     | =read=     | =read=     | 閱讀（拼法相同，但過去式／過去分詞的發音是 /rɛd/，跟原形 /riːd/ 不同） |
+
+一句話收尾：這一類動詞的陷阱不在拼字，而在時態判斷完全要靠句子裡的其他線索——
+=read= 甚至連發音都會偷偷換掉，唸的時候別跟著拼法一起「不變」。
+
+* TODO 過去式與過去分詞相同、但跟原形不同：A-B-B 型 :pattern_abb:
+
+這是不規則動詞裡數量最多的一類，好消息是你只需要記兩個形式（原形、以及
+「過去式＝過去分詞」共用的那個形式），負擔比 A-B-C 型少了三分之一。
+
+#+CAPTION: 過去式與過去分詞相同（A-B-B 型）
+| 原形         | 過去式         | 過去分詞       | 中文意思         |
+|--------------+----------------+----------------+------------------|
+| =bring=      | =brought=      | =brought=      | 帶來             |
+| =buy=        | =bought=       | =bought=       | 購買             |
+| =catch=      | =caught=       | =caught=       | 抓住             |
+| =teach=      | =taught=       | =taught=       | 教導             |
+| =think=      | =thought=      | =thought=      | 思考             |
+| =fight=      | =fought=       | =fought=       | 打鬥、對抗       |
+| =seek=       | =sought=       | =sought=       | 尋求             |
+| =sell=       | =sold=         | =sold=         | 販賣             |
+| =tell=       | =told=         | =told=         | 告訴             |
+| =find=       | =found=        | =found=        | 發現             |
+| =bind=       | =bound=        | =bound=        | 綁、束縛         |
+| =wind=       | =wound=        | =wound=        | 纏繞、上發條     |
+| =grind=      | =ground=       | =ground=       | 磨、碾           |
+| =have=       | =had=          | =had=          | 擁有             |
+| =make=       | =made=         | =made=         | 製作             |
+| =pay=        | =paid=         | =paid=         | 支付             |
+| =say=        | =said=         | =said=         | 說               |
+| =lay=        | =laid=         | =laid=         | 放置（見下方混淆組） |
+| =leave=      | =left=         | =left=         | 離開、留下       |
+| =feel=       | =felt=         | =felt=         | 感覺             |
+| =keep=       | =kept=         | =kept=         | 保持             |
+| =sleep=      | =slept=        | =slept=        | 睡覺             |
+| =sweep=      | =swept=        | =swept=        | 打掃             |
+| =weep=       | =wept=         | =wept=         | 哭泣             |
+| =mean=       | =meant=        | =meant=        | 意指             |
+| =meet=       | =met=          | =met=          | 遇見             |
+| =sit=        | =sat=          | =sat=          | 坐下（見下方混淆組） |
+| =win=        | =won=          | =won=          | 贏得             |
+| =hold=       | =held=         | =held=         | 握、舉行         |
+| =lead=       | =led=          | =led=          | 領導             |
+| =spend=      | =spent=        | =spent=        | 花費（時間／金錢）|
+| =lend=       | =lent=         | =lent=         | 借出             |
+| =send=       | =sent=         | =sent=         | 寄送             |
+| =bend=       | =bent=         | =bent=         | 彎曲             |
+| =build=      | =built=        | =built=        | 建造             |
+| =understand= | =understood=   | =understood=   | 理解             |
+| =stand=      | =stood=        | =stood=        | 站立             |
+| =shine=      | =shone=        | =shone=        | 發光             |
+| =shoot=      | =shot=         | =shot=         | 射擊、拍攝       |
+| =get=        | =got=          | =got=（美式常用 =gotten=） | 得到 |
+| =hear=       | =heard=        | =heard=        | 聽見             |
+| =light=      | =lit=          | =lit=          | 點亮             |
+| =lose=       | =lost=         | =lost=         | 失去             |
+| =strike=     | =struck=       | =struck=       | 打擊、罷工       |
+| =hang=       | =hung=         | =hung=（描述「處以絞刑」時規則變化為 =hanged／hanged=） | 懸掛 |
+
+一句話收尾：這一類的節省空間來自「過去式跟過去分詞共用一個形式」，唯一要
+另外留意的是像 =hang= 這種同一個字因為意思不同、變化規則也跟著切換的例外，
+遇到這種字要連著意思一起記，不能只記拼法。
+
+* TODO 三態全不同：A-B-C 型，只能整組硬記 :pattern_abc:
+
+這一類最花力氣，三個位置都是不同的字，沒有捷徑，但很多字之間有母音變化的
+小規律可以借力（例如 =i → a → u=：=begin/began/begun=、=drink/drank/drunk=、
+=sing/sang/sung=——這幾個字如果先練熟一組，其他同規律的字會背得快很多）。
+
+#+CAPTION: 三態全不同（A-B-C 型）
+| 原形       | 過去式     | 過去分詞     | 中文意思       |
+|------------+------------+--------------+----------------|
+| =begin=    | =began=    | =begun=      | 開始           |
+| =drink=    | =drank=    | =drunk=      | 喝             |
+| =sing=     | =sang=     | =sung=       | 唱歌           |
+| =swim=     | =swam=     | =swum=       | 游泳           |
+| =ring=     | =rang=     | =rung=       | 響鈴           |
+| =sink=     | =sank=     | =sunk=       | 下沉           |
+| =spring=   | =sprang=   | =sprung=     | 躍起、湧現     |
+| =go=       | =went=     | =gone=       | 去             |
+| =be=       | =was/were= | =been=       | 是             |
+| =do=       | =did=      | =done=       | 做             |
+| =see=      | =saw=      | =seen=       | 看見           |
+| =eat=      | =ate=      | =eaten=      | 吃             |
+| =give=     | =gave=     | =given=      | 給予           |
+| =forgive=  | =forgave=  | =forgiven=   | 原諒           |
+| =take=     | =took=     | =taken=      | 拿取           |
+| =mistake=  | =mistook=  | =mistaken=   | 誤解、弄錯     |
+| =write=    | =wrote=    | =written=    | 書寫           |
+| =speak=    | =spoke=    | =spoken=     | 說話           |
+| =wake=     | =woke=     | =woken=      | 醒來           |
+| =break=    | =broke=    | =broken=     | 打破           |
+| =choose=   | =chose=    | =chosen=     | 選擇           |
+| =drive=    | =drove=    | =driven=     | 駕駛           |
+| =ride=     | =rode=     | =ridden=     | 騎乘           |
+| =rise=     | =rose=     | =risen=      | 上升（見下方混淆組） |
+| =fall=     | =fell=     | =fallen=     | 跌落           |
+| =know=     | =knew=     | =known=      | 知道           |
+| =grow=     | =grew=     | =grown=      | 成長           |
+| =throw=    | =threw=    | =thrown=     | 投擲           |
+| =blow=     | =blew=     | =blown=      | 吹             |
+| =fly=      | =flew=     | =flown=      | 飛行           |
+| =draw=     | =drew=     | =drawn=      | 繪畫、拉、汲取 |
+| =wear=     | =wore=     | =worn=       | 穿戴           |
+| =tear=     | =tore=     | =torn=       | 撕裂           |
+| =steal=    | =stole=    | =stolen=     | 偷竊           |
+| =freeze=   | =froze=    | =frozen=     | 結凍、凍結     |
+| =forget=   | =forgot=   | =forgotten=  | 忘記           |
+| =bite=     | =bit=      | =bitten=     | 咬             |
+| =hide=     | =hid=      | =hidden=     | 隱藏           |
+
+一句話收尾：這一類唯一的「省力技巧」是找出母音變化的小群組（=i-a-u=、
+=ow-ew-own=、=eak/oke/oken= 這幾組韻腳很像的字），一次練一組同韻腳的字，
+會比隨機挑字硬背有效率得多。
+
+* TODO 形似字混淆組：長得像、意思卻不一樣的動詞 :confusable:
+
+這一組是面試口語裡最容易當場出錯的地方——不是因為變化規則難，而是因為
+兩個意思完全不同的動詞，剛好拼法只差一兩個字母，說話當下很容易腦袋打結、
+選錯那一組變化。
+
+** =lie=（躺、位於）vs =lay=（放置）vs =lie=（說謊）
+
+三個字讀音、拼法都非常接近，但文法性質不同：=lie=（躺）跟 =lie=（說謊）都是
+*不及物動詞*（後面不能直接接受詞），=lay=（放置）是*及物動詞*（後面一定要接
+一個受詞，「放置」的對象）。
+
+#+CAPTION: lie／lay／lie 三組變化對照
+| 原形             | 過去式   | 過去分詞  | 及物性       | 中文意思     |
+|------------------+----------+-----------+--------------+--------------|
+| =lie=            | =lay=    | =lain=    | 不及物       | 躺、位於     |
+| =lay=            | =laid=   | =laid=    | 及物         | 放置、下（蛋）|
+| =lie=            | =lied=   | =lied=    | 不及物       | 說謊         |
+
+最容易出錯的地方，是 =lie=（躺）的過去式剛好長得跟 =lay=（放置）的原形一模
+一樣，導致很多人以為兩者是同一個字的不同時態：
+
+- =lie=（躺）的過去式：=I lay on the bed for an hour.=（=lay= 在這裡是
+  「躺」的過去式，不是「放置」的原形）
+- =lay=（放置）的原形：=Please lay the documents on the table.=（這裡
+  才是「放置」這個及物動詞，後面一定要接受詞 =the documents=）
+
+判斷技巧：先問這個動作後面有沒有接一個「被放置的東西」——有受詞就是
+=lay=（放置）那一組，沒有受詞就是 =lie=（躺）那一組。
+
+** =rise=（自行上升）vs =raise=（使...上升）
+
+同樣的及物／不及物差異：=rise= 是不及物動詞，主詞自己上升，背後沒有一個
+「使它上升的人」；=raise= 是及物動詞，一定有一個施加動作的主詞，把某個
+受詞舉起或提高。
+
+#+CAPTION: rise／raise 對照
+| 原形     | 過去式    | 過去分詞    | 及物性 | 中文意思     |
+|----------+-----------+-------------+--------+--------------|
+| =rise=   | =rose=    | =risen=     | 不及物 | （自行）上升 |
+| =raise=  | =raised=  | =raised=    | 及物   | 提高、舉起   |
+
+- =Costs have risen sharply this quarter.=（成本自己上升，沒有人「使」它
+  上升，用不及物的 =rise=）
+- =We raised the budget to cover the additional costs.=（「我們」是主詞，
+  主動把預算提高，後面接受詞 =the budget=，用及物的 =raise=）
+
+** =sit=（自己坐下）vs =set=（把某物放定）
+
+跟前兩組同一個邏輯：=sit= 是不及物動詞（自己坐下），=set= 是及物動詞
+（把某個東西固定放置在某個狀態）。=set= 剛好也是前面「三態全同」那一組
+的成員，容易在腦中跟 =sit/sat/sat= 混在一起。
+
+- =Please sit down.=（不及物，沒有受詞）
+- =Please set the report on my desk.=（及物，受詞是 =the report=）
+
+一句話收尾：這三組混淆的共同破解法都一樣——先問這個動詞後面有沒有接一個
+「被動作影響的受詞」，有受詞的那一個（=lay／raise／set=）是及物動詞，沒有
+受詞、動作自己發生在主詞身上的那一個（=lie／rise／sit=）是不及物動詞，
+先判斷及物性，就不會選錯整組變化。
+
+-----
+
+面試口語裡最容易在毫無準備的情況下脫口而出的，通常是 A-B-B 型裡日常對話
+高頻出現的那幾個字（=said=、=told=、=found=、=made=、=had=、=met=、
+=felt=），以及 A-B-C 型裡描述經歷跟成果常用到的那幾個（=took=、=gave=、
+=wrote=、=spoke=、=broke=、=knew=、=grew=）。複習優先順序建議先把這兩批
+高頻字，還有形似字混淆組練到 MASTERED，其餘規模較大的清單可以留著查閱用，
+不必逐字硬背到滾瓜爛熟。

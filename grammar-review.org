@@ -1,0 +1,440 @@
+#+TITLE: 碩士學歷英文面試文法複習
+#+DATE: [2026-07-15 Wed]
+#+OPTIONS: toc:2 num:nil
+#+FILETAGS: :grammar:interview:
+#+TODO: TODO(t) REVIEWING(r) | MASTERED(m)
+#+STARTUP: overview
+
+這份文件在解決一個具體的落差：你已經能用英文正確地造句，文法「大致上」不會錯，
+但面試是一個特別挑剔的場合——考官在聽的不只是「這句話對不對」，還有「這句話夠不夠
+精準、夠不夠正式、夠不夠像是一個受過完整訓練的人在說話」。碩士學歷這個身分帶來的
+期待，恰好就落在這個灰色地帶：不是基礎文法（名詞動詞形容詞），而是「連很多母語人士
+自己都講得含糊，但受過訓練的人會講對」的那一層——時態的精準選擇、假設語氣、關係
+子句的限定與否、正式語域裡的介系詞搭配……這些東西平常聊天不會被挑，但面試官心裡會
+默默扣分。
+
+每一個主題都是一個獨立的標題（headline），狀態用 =TODO= / =REVIEWING= / =MASTERED=
+三段式追蹤——複習過一輪但還沒把握就標成 REVIEWING，能夠不假思索造出正確句子再標
+MASTERED。標籤（tag）標出這個主題屬於哪個文法範疇，方便之後用 Emacs 的 agenda 或
+tag search 篩選複習。
+
+-----
+
+* TODO 現在完成式與過去簡單式：面試裡最容易混用的兩個時態 :tense:
+
+** 為什麼這兩個時態的選錯，面試官聽得特別清楚？
+
+你可能會覺得反正兩個都是「過去發生的事」，選哪個都差不多——但面試官在聽的其實是
+「這件事跟現在的你還有沒有關係」。這正是這兩個時態唯一的判斷依據，不是時間的遠近。
+
+*過去簡單式*（simple past，例如 =I worked at ABC Corp for three years=）講的是一個
+已經*在時間上封閉*的事件——那份工作已經結束，跟現在的你之間隔著一個明確的句點。
+*現在完成式*（present perfect，例如 =I have worked in data analysis for three years=）
+講的則是一個*還沒關上的時間窗*——這件事從過去某個點延續到現在，或者這件事造成的
+影響現在還在。所以差別不是「多久以前」，而是「那件事跟現在的你之間，那扇窗關了沒」。
+
+面試裡最常見的誤用，是描述「現在仍然成立的技能或經驗」卻用了過去簡單式：
+
+- 錯誤：=I worked with cross-functional teams.=（聽起來像是你現在已經不這樣工作了）
+- 正確：=I have worked with cross-functional teams throughout my graduate research.=
+  （這個經驗延續到現在，你現在仍然具備這個能力）
+
+反過來，如果講的是一段已經明確結束、而且你會附上具體時間點的經歷（例如某段實習、
+某個已交付的專案），那扇窗本來就是關著的，用過去簡單式才對：
+
+- 正確：=I completed my thesis in 2025.=（論文已經交出去了，這件事沒有「仍在繼續」
+  的空間）
+- 錯誤：=I have completed my thesis in 2025.=（現在完成式不能跟明確的過去時間點
+  一起出現，因為兩者在邏輯上互相打架——「窗還開著」跟「一個釘死的時間點」不能
+  同時成立）
+
+一句話收尾：*這件事跟現在的你有沒有關係，決定了要不要開那扇窗——窗開著用現在
+完成式，窗關了、還附帶明確時間點，就用過去簡單式。*
+
+* TODO 條件句與假設語氣：回答「如果你...會怎麼做」的關鍵句型 :mood:conditional:
+
+** 為什麼條件句在面試裡幾乎必考？
+
+行為式面試題（behavioral question）最愛問的就是假設情境——「如果團隊意見分歧，你
+會怎麼處理？」「如果現在讓你重來一次，你會怎麼做？」這些問題的回答本質上都是條件句，
+而條件句選錯種類，聽起來就會像是「這個人可能誤解了我在問假設情況，還是真實情況」。
+
+條件句的核心邏輯很單純：*你選的動詞形式，就是在告訴聽者這件事有多「真實」*。
+第一句話的形式，決定了整句話的「真實度刻度」設在哪裡：
+
+- *第一類條件句*（真實可能）：=If the team disagrees, I clarify the shared goal first.=
+  這在講一個「隨時可能真的發生」的一般狀況，if 子句用現在式，主要子句直接用現在式
+  或 will。
+- *第二類條件句*（假設、不太可能或違反現況）：=If I were leading that project again,
+  I would prioritize stakeholder alignment earlier.= 這裡的重點是 =were=——第二類
+  條件句無論主詞是誰，be 動詞一律用 =were=（這是英文裡少數留下來的假設語氣殘跡，
+  文法上叫 subjunctive mood）。因為它在講一個「現在並非如此」的假設，用過去式的
+  形狀去標記「這只是假設，不是事實」。
+- *第三類條件句*（過去的假設，事實上沒發生）：=If I had known about the deadline
+  earlier, I would have restructured my schedule.= 這是面試裡回答「有沒有想過重來」
+  類問題最常用到的句型——if 子句用過去完成式 =had + 過去分詞=，主要子句用
+  =would have + 過去分詞=。
+
+常見錯誤是把「假設」講成「一般事實」，混用了第一類跟第二類的動詞形式：
+
+- 錯誤：=If I was the team lead, I will change the approach.=（was 應該是 were，
+  will 應該是 would——兩個時態刻度對不上，聽起來像是講到一半換了假設的前提）
+- 正確：=If I were the team lead, I would change the approach.=
+
+一句話收尾：*動詞形式是你在告訴考官這件事有多真實——一般狀況用現在式、跟現況相反
+的假設用過去式＋were、對過去的假設用過去完成式，三個刻度不能中途切換。*
+
+* TODO 情態動詞的委婉語氣：will／would／could／might 怎麼選 :modals:register:
+
+** 為什麼同一件事，換一個情態動詞，聽起來的專業度差這麼多？
+
+英文的情態動詞（modal verb）除了表示「能不能」「會不會」，還有一層台灣英文教育
+比較少強調的功能：*標示你這句話講得多篤定*。面試是一個需要拿捏分寸的場合——太
+篤定顯得武斷，太模糊又顯得沒把握，情態動詞就是拿來校準這個分寸的工具。
+
+把這些情態動詞想成一條「篤定程度」的刻度尺，從最直接到最委婉：
+
+- =will= — 直接承諾／肯定的事實：=I will complete this by Friday.=
+- =would= — 禮貌化、假設性、或轉述習慣：=I would suggest starting with a smaller
+  pilot.=（把建議包裝得沒那麼強勢）
+- =could= — 表示「有這個可能性／能力」，語氣比 will 更留有彈性：=This approach
+  could reduce processing time by 20%.=
+- =might/may= — 最保守的推測，用在你自己都還不完全確定的情況：=There might be
+  edge cases we haven't tested yet.=
+
+面試裡最常見的問題，是該用委婉語氣的地方用了太直接的說法，聽起來像在下判斷而不是
+在提建議：
+
+- 過度武斷：=This is the best solution.=（除非你真的有把握為這句話辯護到底，
+  否則這句話等於把自己逼到牆角）
+- 拿捏得宜：=This could be one of the more effective solutions, depending on the
+  team's constraints.=（同樣的內容，但留了討論的餘地，也顯得你考慮過其他可能性）
+
+反過來，回答「你有沒有做過 X」這種事實性問題時，若整句都用 might／could 包裝，
+反而顯得心虛沒把握：
+
+- 顯得心虛：=I might have led a small team before.=（這是一件你應該知道有沒有
+  發生過的事，用 might 反而製造了不確定感）
+- 正確：=I have led a small team of four during my thesis project.=（事實直接
+  用現在完成式或過去式陳述，把 modal 留給真正的推測與建議）
+
+一句話收尾：*情態動詞是你手上的音量旋鈕——陳述已發生的事實轉到最大聲（不用
+modal），提出建議或推測時轉小聲（would / could / might），分寸放對了，語氣才會
+顯得既專業又謙遜。*
+
+* TODO 關係子句：限定與非限定，which／that／who／whom 怎麼分 :relative_clauses:
+
+** 為什麼 that 跟 which 不能隨便換著用？
+
+中文的「的」字結構沒有這個區分，這也是為什麼中文母語者最容易在這裡卡住——中文說
+「我負責的那個專案」跟「我負責的專案，順便一提它後來得獎了」，聽起來文法上沒有
+差異，但英文把這兩種情況硬性分成兩種不同的子句，因為它們回答的其實是不同的問題。
+
+*限定關係子句*（defining/restrictive clause）在*縮小範圍*，告訴聽者「是哪一個」，
+沒有這個子句整句話的意思就不完整：=The project that I led won an award.=（如果
+去掉 that 子句，聽者不知道是哪個專案得獎了）。這種子句前面不加逗號，可以用
+=that= 或 =which=。
+
+*非限定關係子句*（non-defining/non-restrictive clause）則是*附加一個額外資訊*，
+去掉它整句話的核心意思仍然完整：=My thesis project, which took two years to
+complete, won an award.=（去掉這段插入語，「我的論文專案得獎了」這件事本身
+並不會變得不完整）。這種子句前後一定要加逗號，而且只能用 =which=，不能用 =that=。
+
+這個區分在面試裡最實際的影響，是描述唯一的專案／唯一的老闆時，錯用限定子句會
+產生奇怪的暗示：
+
+- 有暗示問題：=My advisor who specializes in NLP encouraged me to pursue this
+  research.=（如果你只有一位指導教授，用限定子句「who specializes in NLP」
+  暗示著「彷彿你有好幾位指導教授，這句話是在從中指認出是哪一位」）
+- 正確：=My advisor, who specializes in NLP, encouraged me to pursue this
+  research.=（加上逗號，變成附加說明，讀者知道你只有一位指導教授）
+
+至於 =who= 跟 =whom= 的選擇，判斷方法很單純：把子句裡的關係代名詞換成 he/she
+（主詞）或 him/her（受詞），能對上哪一個就用哪一個——=The professor whom I
+worked with= 之所以是 whom，是因為還原成 =I worked with him=，him 是受詞
+位置。不過在口語與大多數面試場合，=who= 已經普遍被接受取代 whom，除非是非常
+正式的書面場合，才需要嚴格區分。
+
+一句話收尾：*先問這句子句是在縮小範圍還是在附加資訊——縮小範圍用限定子句
+（可以是 that/which，不加逗號），附加資訊用非限定子句（只能是 which，一定
+加逗號），選錯的後果是暗示了一個你沒有的「其他選項」。*
+
+* TODO 平行結構：條列成就與職責時最容易露餡的地方 :parallel:
+
+** 為什麼平行結構出錯，聽起來會特別「卡」？
+
+面試裡描述經歷幾乎一定會用到條列式的句子——「我負責了 A、B、還有 C」，而這種
+句子有一個文法上的硬性規則：*列在一起的每一項，文法形式必須一致*。這不是
+美感問題，而是句子結構在邏輯上要求每一項都能被同一個主詞、同一個動詞形式平順地
+接下去讀完。
+
+破壞平行結構最常見的方式，是條列時中途換了動詞形式：
+
+- 結構不平行：=My responsibilities included managing the budget, to coordinate
+  with vendors, and communication with clients.=（第一項是動名詞 managing，
+  第二項卻換成不定詞 to coordinate，第三項又換成純名詞 communication——三種
+  形式各講各的，讀者的腦袋要不斷切換句型去理解）
+- 結構平行：=My responsibilities included managing the budget, coordinating
+  with vendors, and communicating with clients.=（三項全部統一成動名詞形式，
+  讀起來是一條連貫的清單，而不是三個各自獨立的句子硬接在一起）
+
+這個規則同樣適用在用 =not only... but also= 或 =both... and= 連接兩件事的時候——
+連接詞前後的文法形式也必須對稱：
+
+- 不對稱：=She is not only skilled in data analysis but also can communicate
+  well.=（not only 後面接的是形容詞片語 skilled in..., but also 後面卻換成
+  了一個完整的子句 can communicate...，兩邊形狀對不上）
+- 對稱：=She is not only skilled in data analysis but also effective at
+  communicating findings.=（兩邊都是「形容詞＋介系詞片語」的形狀，讀起來是
+  同一種句型的兩個對稱版本）
+
+一句話收尾：*條列或用對等連接詞接起來的每一項，文法形式要能互相替換而不
+違和——只要其中一項換了形狀（動名詞變不定詞、片語變子句），整句話就會讓人
+覺得卡卡的，即使每一項單獨拿出來看都沒有錯。*
+
+* TODO 動名詞與不定詞：動詞後面該接哪一個，意思常常不一樣 :verb_patterns:
+
+** 為什麼同一個字後面接不同形式，意思會整個翻轉？
+
+有一小群動詞後面接動名詞（=-ing=）或不定詞（=to + 原形=），意思幾乎沒有差別，
+例如 =like to swim= 跟 =like swimming=。但面試裡最容易踩雷的，是那一小群「接哪個
+形式意思完全不同」的動詞，因為選錯不是文法瑕疵，而是講出了另一件事。
+
+最關鍵的兩個字是 =remember= 跟 =stop=：
+
+- =I remembered to submit the report.=（不定詞：先記得，然後才去做這件事——
+  這件事完成了，因為你記得要做）
+- =I remembered submitting the report.=（動名詞：記得「已經做過」這件事本身——
+  這是在回憶一段已經發生過的動作）
+
+- =I stopped to check the data.=（不定詞：停下手邊的事，是為了去做另一件事——
+  你暫停了 A，去做 B）
+- =I stopped checking the data.=（動名詞：停止了「檢查資料」這個動作本身——
+  你不再檢查資料了）
+
+面試裡描述工作方法時，這個差別會直接影響對方理解你做了什麼：如果你想說「我停下
+手邊工作去確認一個假設」，用了動名詞形式 =I stopped verifying the assumption=，
+聽起來反而變成「我不再驗證這個假設了」，意思整個相反。
+
+另一個常見的模式是介系詞後面只能接動名詞，不能接不定詞——這也是中文母語者常見
+的失誤，因為中文「在...之前」「透過...」後面接的動作在中文裡沒有形式變化：
+
+- 錯誤：=I improved efficiency by to automate repetitive tasks.=
+- 正確：=I improved efficiency by automating repetitive tasks.=（介系詞 by 後面
+  一律接動名詞）
+
+一句話收尾：*先看動詞是哪一種——多數動詞接哪個形式意思不變，但 remember／
+stop 這類動詞的兩種形式代表兩件不同的事，而介系詞後面則是不定詞完全出局的
+場合，只能用動名詞。*
+
+* TODO 冠詞 a／an／the：可數不可數之外，真正的判斷邏輯 :articles:
+
+** 為什麼中文母語者在冠詞這關特別辛苦？
+
+中文沒有冠詞系統，這代表你的母語完全沒有給你任何直覺可以借用——這是唯一一個
+文法點，錯誤不是「規則記錯」，而是「腦中根本沒有這個判斷維度」，所以特別需要把
+判斷邏輯講清楚，而不是死背例外清單。
+
+冠詞的判斷邏輯，第一層是可數與不可數：可數名詞的單數形式*不能*赤裸裸地站在
+句子裡，前面一定要有冠詞或其他限定詞（=a project=、=the project=、=my project=，
+但不能只是光禿禿的 =project=）；不可數名詞（=information=、=feedback=、
+=research=）本身就可以直接使用，不需要冠詞。這也是為什麼面試裡常見的錯誤是
+把不可數名詞硬加上 =a=：
+
+- 錯誤：=I did a research on consumer behavior.=（research 是不可數名詞，不能
+  加 a，也沒有複數形 researches 用來表示「研究」這個學術活動本身——如果是指
+  「一份研究報告」，該用的字是 =a research paper= 或 =a study=）
+- 正確：=I conducted research on consumer behavior.=
+
+第二層判斷，是在可數名詞確定要用冠詞的前提下，決定用 =a/an= 還是 =the=——關鍵
+不是「東西的性質」，而是*聽者心裡是否已經知道你在講哪一個*。第一次提到、
+聽者心裡還沒有具體對象的，用 =a/an=；提過一次之後再提，或者情境裡本來就只有
+一個、聽者一定知道是哪個的，用 =the=：
+
+- =I worked on a project last year. The project involved building a
+  recommendation system.=（第一句用 a，因為聽者第一次聽到；第二句用 the，
+  因為現在聽者已經知道是哪個專案了）
+
+一句話收尾：*先問這個名詞可不可數——不可數名詞本身就能單獨站，可數名詞
+單數一定要掛冠詞；掛哪一個冠詞，看的是聽者心裡有沒有已經鎖定的對象，第一次
+出現用 a/an，之後或情境裡獨一無二的用 the。*
+
+* TODO 主詞動詞一致：collective noun、either/or、there is/are 的陷阱 :agreement:
+
+** 為什麼主詞動詞一致這麼基礎的規則，複雜句子裡還是會出錯？
+
+主詞動詞一致（subject-verb agreement）在簡單句子裡幾乎不會出錯——你不會把
+=He work= 講成這樣。真正的陷阱出現在主詞本身變得複雜的時候：主詞跟動詞中間
+隔了一長串修飾語，或者主詞是由 either/or、neither/nor 這類連接詞組成的時候，
+你的注意力會被中間插入的內容拉走，忘了回頭確認真正的主詞是誰。
+
+第一個陷阱：主詞跟動詞之間插入了一段修飾語，動詞卻誤跟插入語裡最近的那個名詞
+做一致：
+
+- 錯誤：=The list of responsibilities outlined in the job description were
+  challenging.=（真正的主詞是單數的 =list=，were 誤跟了插入語裡的複數名詞
+  =responsibilities= 做一致）
+- 正確：=The list of responsibilities outlined in the job description was
+  challenging.=（劃掉中間所有的介系詞片語，剩下的骨架是 =The list... was...=，
+  一目了然）
+
+第二個陷阱：=either... or=／=neither... nor= 連接兩個主詞時，動詞要跟*最靠近
+動詞的那個主詞*做一致，而不是自動當作複數：
+
+- =Neither the manager nor the team members were informed.=（team members
+  是複數，離動詞最近，動詞用 were）
+- =Neither the team members nor the manager was informed.=（同樣兩個主詞交換
+  順序，離動詞最近的變成單數的 manager，動詞就要改成 was）
+
+第三個陷阱：=there is/are= 開頭的句子，真正的主詞其實在動詞後面，不是 there
+本身，容易因為順序而看漏：
+
+- 錯誤：=There is several factors to consider.=（真正的主詞是複數的 factors，
+  動詞卻用了單數的 is）
+- 正確：=There are several factors to consider.=
+
+一句話收尾：*動詞永遠只認真正的主詞，不認離它最近的那個字——遇到長插入語就
+先把插入語劃掉看骨架，遇到 either/or 就看最靠近動詞的那一個，遇到 there
+is/are 就先往後找真正的主詞在哪裡。*
+
+* TODO 間接引語：轉述面試官的問題與自己過去的對話 :reported_speech:
+
+** 為什麼轉述別人說過的話，動詞要整組往後退一格？
+
+面試裡常常需要轉述——「我的主管問我為什麼選這個方法」「客戶當時說他們需要更快
+的交付時間」。這種轉述句叫間接引語（reported/indirect speech），背後的邏輯
+是：當你把一句話從「引號裡直接引用」改成「用自己的話轉述」，你等於是站在一個
+比說話當下更晚的時間點回頭講這件事，所以整組時態要跟著往過去退一格，反映出
+「這是在事後轉述的」這個立場。
+
+退一格的規則，是把每個時態往過去移一階：
+
+- 現在式 → 過去式：="I need more time."= → =She said (that) she needed more
+  time.=
+- 過去式 → 過去完成式：="I finished the analysis."= → =He said (that) he had
+  finished the analysis.=
+- =will= → =would=：="I will follow up."= → =They said (that) they would
+  follow up.=
+
+轉述問句時，還有一個台灣學習者常忽略的規則：*間接問句要恢復成直述句的
+語序*，不能保留原本問句的倒裝：
+
+- 錯誤：=My manager asked me why did I choose this approach.=（保留了原本
+  問句 =why did I choose= 的倒裝語序）
+- 正確：=My manager asked me why I had chosen this approach.=（還原成直述句
+  語序 =I had chosen=，並且時態也往過去退一格）
+
+不過，如果轉述的內容是一個*現在仍然成立的一般事實或習慣*，時態可以不退格，
+因為那件事本身沒有被「時間往前推」這個動作影響：
+
+- =She said (that) water boils at 100 degrees Celsius.=（這是恆常的事實，不
+  受轉述時間點影響，不需要退格成 boiled）
+
+一句話收尾：*轉述等於站在事後回頭講這件事，所以時態整組往過去退一格、問句
+語序還原成直述句——除非轉述的是一個不受時間影響的恆常事實，那就原地不動。*
+
+* TODO 被動語態：什麼時候該藏起動作的執行者 :voice:
+
+** 為什麼「誰做的」有時候該講，有時候故意不講？
+
+被動語態（passive voice）常被簡化成「正式場合就該多用被動」，但這其實抓錯了
+重點。被動語態真正的功能，是讓你能夠*選擇要不要把動作的執行者放進句子裡*——
+主動語態的結構逼你一定要先講「誰做了這件事」，被動語態則讓「誰做的」變成可有
+可無的資訊，可以完全省略。
+
+面試裡有兩種情況特別適合被動語態：第一種是*描述一個團隊共同完成、你不想把
+功勞攬成只有自己一人*的成果：=The system was redesigned to reduce latency by
+30%.=（不強調是誰重新設計的，讓聽者專注在成果本身）。第二種是*執行者是誰
+根本不重要，重要的是流程或結果*：=The data was collected over a six-month
+period.=（誰收集資料不是重點，資料收集這件事本身跟它的時間跨度才是重點）。
+
+但反過來，如果面試官問的正是「你」做了什麼——例如 =Tell me about a project
+you led=——這時候硬用被動語態，反而會把你自己從句子裡藏起來，等於迴避了
+問題真正在問的東西：
+
+- 迴避了主詞：=The project was led and the budget was managed.=（聽起來像是
+  在描述一件自然發生的事，你自己的角色完全消失在句子外）
+- 正確：=I led the project and managed a budget of $50,000.=（面試官在問你
+  做了什麼，你就該是句子的主詞）
+
+一句話收尾：*被動語態是拿來刻意隱藏或淡化「誰做的」，用在描述團隊成果或
+執行者不重要的流程；面試官點名問「你」做了什麼的時候，把自己放回主詞的
+位置，才是誠實回答了問題。*
+
+* TODO 介系詞的固定搭配：形容詞與名詞後面該接哪一個 :prepositions:
+
+** 為什麼介系詞沒有規則可以推導，只能一組一組記？
+
+前面幾個文法點都有一套邏輯可以推導答案，但介系詞的固定搭配（collocation）是
+少數幾乎沒有邏輯、只能靠記憶累積的一塊——英文母語者自己也是靠語感記住哪個字
+後面接哪個介系詞，而不是靠規則推導。這正是為什麼中文母語者容易在這裡「用中文
+邏輯硬套」，因為中文的介系詞劃分方式跟英文完全不對應。
+
+面試裡最高頻出現、最容易用錯的一組是描述職責與角色的搭配：
+
+- =be responsible for something=（不是 responsible of／to，除非後面接的是人，
+  例如 =responsible to the CEO= 表示「對誰負責、向誰報告」）
+- =be in charge of something=（不是 in charge for）
+- =be involved in something=（不是 involved with，involved with 通常用在
+  人際關係的語境，意思會偏掉）
+- =be interested in something=（不是 interested to；interested to 只在
+  =interested to hear/see/know= 這種接不定詞、表示「很想知道後續」的固定
+  說法裡才會出現，跟 be interested in 是兩個不同的結構）
+- =collaborate with someone on something=（跟誰合作，用 with；針對什麼事
+  合作，用 on——這兩個介系詞在同一句話裡經常一起出現，容易漏掉其中一個）
+
+一個實際判斷的小技巧：遇到不確定的組合時，與其憑感覺硬猜，不如回想一個你
+確定聽過的完整例句，把新的名詞代進那個例句的位置——例如不確定
+=responsible ___ the budget= 該填什麼，就回想 =I am responsible for the
+outcome= 這種你有把握的句子，代入法通常比憑空回想規則更可靠。
+
+一句話收尾：*介系詞搭配沒有邏輯可以推導，中文的介系詞直覺在這裡完全不能用，
+面試前把高頻的職責／角色搭配（responsible for、in charge of、involved in、
+collaborate with... on...）當成一組一組的固定詞組整串記下來，比逐條背規則
+更有效。*
+
+* TODO 倒裝句：正式語域裡用來加強語氣的句型 :inversion:
+
+** 為什麼有些強調句子，動詞會跑到主詞前面？
+
+倒裝句（inversion）是英文正式語域裡專門用來*加強語氣*的工具——當一個否定或
+限定意味的副詞（not only、never、only then、rarely...）被移到句首去強調的
+時候，英文的規則要求後面的主詞和動詞也要跟著倒裝，變成類似問句的語序。這不是
+裝飾性的花俏用法，而是這類副詞放在句首時的強制規則。
+
+最常出現在面試回答裡的，是 =Not only... but also...= 這組句型，用來強調「不只
+做了一件事，還做了另一件更值得一提的事」：
+
+- 沒有倒裝（一般語序）：=I not only completed the project but I also trained
+  two junior analysts.=（可以這樣講，但語氣比較平）
+- 有倒裝（強調語氣）：=Not only did I complete the project, but I also
+  trained two junior analysts.=（=not only= 放到句首後，後面的子句要倒裝成
+  =did I complete=，用助動詞 did 把主詞 I 推到後面，模仿問句的語序來製造
+  強調的效果）
+
+另一個常見情境，是強調某件事「直到某個時間點才發生」，用 =Only after= 或
+=Only then= 開頭：
+
+- =Only after presenting the findings to stakeholders did I realize the
+  scope needed to change.=（=Only after...= 這個時間片語放在句首，後面的
+  子句同樣要倒裝成 =did I realize=）
+
+需要特別注意的陷阱是：倒裝只發生在這類副詞片語被移到*句首*的時候——如果
+=not only= 或 =only after= 留在句子中間的原本位置，就完全不需要倒裝：
+
+- 不需要倒裝：=I realized the scope needed to change only after presenting
+  the findings.=（=only after...= 留在句尾，句子維持一般語序）
+
+一句話收尾：*否定或限定的副詞片語一旦被搬到句首去加強語氣，後面的主詞動詞
+就要跟著倒裝成問句語序；同一個片語留在原本的位置，就不會觸發倒裝——觸發
+條件是「位置搬到句首」，不是「用了這個詞」本身。*
+
+-----
+
+面試當天真正會被聽出來的，往往不是單一一條規則背得熟不熟，而是*時態選擇跟
+語氣拿捏是否前後一致*——如果整場面試忽而用現在完成式忽而用過去簡單式描述
+同一段經歷，或者忽而用 will 忽而用 might 表達同一種把握程度，這種不一致比
+單一個文法錯誤更容易讓考官覺得「這個人講話還沒有定下自己的腔調」。複習的
+順序建議：先把「現在完成式 vs 過去簡單式」與「情態動詞的委婉語氣」這兩個
+最常在整場對話裡反覆用到的主題練到 MASTERED，其餘主題可以留到針對性複習
+（例如描述團隊合作經歷前，先複習被動語態那一節）。
